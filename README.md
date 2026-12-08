@@ -11,6 +11,7 @@
 | `employees/<岗位>/HANDBOOK.md` | 岗位手册：怎么做 |
 | `employees/<岗位>/LESSONS.md` | 经验库：学到了什么 |
 | `knowledge/` | 共享知识：平台规则、品牌定位、对标对象 |
+| `knowledge/products/` | 产品说明：卖点、怎么用、常见问题（答疑用） |
 | `state/` | 业务状态：做到哪了（任务单、日报、业务数据） |
 | `.agents/skills/<岗位>/SKILL.md` | agent 入口：你是谁、先读什么 |
 
@@ -25,7 +26,7 @@
 请阅读本仓库的 README.md 和 company/ORG.md，帮我初始化一个新业务：<一句话描述业务>。
 1. 问我业务目标、需要哪些岗位、每个岗位做什么、哪些动作必须我审批。
 2. 按我的回答填好 company/ORG.md；每个岗位复制 employees/_role 和 .agents/skills/_role 并改名填写；
-   在 knowledge/ 和 state/ 建好该业务需要的文件。
+   在 knowledge/ 和 state/ 建好该业务需要的文件；已有产品按 knowledge/products/_product.md 各写一份产品说明。
 3. 删掉 _role 模板目录，开 PR 给我审。
 ```
 
